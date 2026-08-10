@@ -11,6 +11,11 @@
     font-weight: normal;
 }
 
+@font-face {
+    font-family: 'Bebas';
+    src: url('../fontes/BebasNeue-Regular.ttf') format('opentype')
+}
+
 
 :root {
     --cor0: #c5ebd6;
@@ -21,7 +26,7 @@
     --cor5: #063d1e;
 
     --fonte-padrao: Arial, Verdana, Helvetica, sans-serif;
-    --fonte-destaque: 'Bebas Neue', cursive;
+    --fonte-destaque: 'Bebas', cursive;
     --fonte-android: 'Android', cursive;
 }
 
@@ -47,17 +52,17 @@ header {
 
 }
 
-header>h1 {
+header > h1 {
     margin-top: 30px;
     color: white;
     font-family: var(--fonte-destaque);
     font-size: 3em;
-    margin-bottom: 20px;
+    padding-bottom: 50px;
     text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.45);
     font-weight: normal;
 }
 
-header>p {
+header > p {
     font-family: var(--fonte-padrao);
     font-size: 1.2em;
     color: white;
@@ -75,7 +80,7 @@ nav {
     box-shadow: 0px 7px 9px rgba(0, 0, 0, 0.4);
 }
 
-nav>a {
+nav > a {
     color: var(--cor1);
     padding: 10px;
     border-radius: 5px;
@@ -84,7 +89,7 @@ nav>a {
     transition-duration: .5s;
 }
 
-nav>a:hover {
+nav > a:hover {
     background-color: var(--cor3);
     color: var(--cor5);
 
